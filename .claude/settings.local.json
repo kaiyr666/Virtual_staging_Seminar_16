@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python evaluate_property.py)",
+      "WebSearch",
+      "WebFetch(domain:ai.google.dev)",
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "WebFetch(domain:deepwiki.com)",
+      "WebFetch(domain:googleapis.github.io)",
+      "Bash(python -c ' *)",
+      "WebFetch(domain:developers.openai.com)",
+      "Bash(python -)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}
