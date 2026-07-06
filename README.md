@@ -2,6 +2,12 @@
 
 This project is an AI-powered pipeline designed for the real estate industry. It enables intelligent **Virtual Staging** of property photos and automated **Design Assessment**. Using Google's Gemini multimodal models and a PostgreSQL database, the system allows you to effortlessly add or modify furniture in a room via natural language, evaluate the impact of the changes on the property's design score, and calculate real-world estimated costs based on a local furniture catalog.
 
+CLI tool that virtually re-stages real-estate photos and scores before/after design quality with an estimated furniture cost breakdown.
+Built to explore multimodal image generation and vision-language evaluation together in one pipeline, rather than either in isolation.
+Stack: Python, Gemini (image-gen + vision-language), PostgreSQL, Docker.
+
+*Study project from a self-directed AI-engineering period — grounding, not production.*
+
 ## 🚀 Features
 
 1. **Instruction-Based Image Editing:** Uses Gemini's image generation capabilities to naturally edit a photo based on your text prompt (e.g., "replace the table with a white modern coffee table"), keeping the rest of the room untouched.
